@@ -28,7 +28,7 @@ and shows the results in a terminal GUI, a coloured Gantt chart and visual HTML 
 
 ```bash
 sudo apt install g++ whiptail
-git clone https://github.com/<your-username>/cpu-scheduler-bash.git
+git clone https://github.com/jinn-vs/cpu-scheduler-bash.git
 cd cpu-scheduler-bash
 bash setup.sh        # compiles the C++ workload program
 ./scheduler.sh       # opens the GUI
