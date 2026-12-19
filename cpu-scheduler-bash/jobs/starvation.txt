@@ -1,0 +1,8 @@
+# LOW keeps waiting while high-priority jobs keep arriving - run Priority with aging OFF, then ON
+# name  type  arrival_ms  burst_ms  priority
+LOW     cpu   150         800       4
+H1      cpu   0           700       1
+H2      cpu   700         700       1
+H3      cpu   1300        700       1
+H4      cpu   1900        700       1
+H5      cpu   2500        700       1

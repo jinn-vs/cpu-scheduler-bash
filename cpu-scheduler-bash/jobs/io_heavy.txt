@@ -1,0 +1,6 @@
+# Many I/O-bound jobs with one long CPU job - shows why MLFQ and RR help
+# name  type   arrival_ms  burst_ms  priority
+LONG    cpu    0           3000      3
+IO1     io     200         500       2
+IO2     io     400         500       2
+MIX1    mixed  600         900       1

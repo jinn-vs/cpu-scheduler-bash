@@ -1,0 +1,8 @@
+# This file has mistakes on purpose, to show input checking
+P1   cpu    0      1000   3
+P1   cpu    100    500    2
+P2   disk   0      500    2
+P3   cpu    -5     500    2
+P4   cpu    0      50     2
+P5   io     0      700    11
+P6   io     200    700    1

@@ -1,0 +1,7 @@
+# Sample job set - mixed workload
+# name  type   arrival_ms  burst_ms  priority(1=highest)
+P1      cpu    0           2000      3
+P2      cpu    300         800       1
+P3      io     600         600       4
+P4      mixed  900         1200      2
+P5      cpu    1200        400       5

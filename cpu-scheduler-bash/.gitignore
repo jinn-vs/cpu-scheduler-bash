@@ -1,0 +1,6 @@
+# compiled workload
+workload/workload
+
+# generated reports
+reports/*
+!reports/.gitkeep
